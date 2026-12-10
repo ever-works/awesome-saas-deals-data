@@ -1,0 +1,11 @@
+name: "12happy for Open Source"
+description: "12happy's open source program: the Pro plan at no cost for 12 months for maintainers, with uptime monitoring and status pages."
+source_url: "https://www.12hpy.com/open-source"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.12hpy.com.ico"
+markdown: "## Details\n\n- Vendor: 12happy\n- Uptime monitoring and status pages for the project's own site, docs, package registry, demo or API.\n- 20 monitors checked as often as every 60 seconds, up to 3 status pages on the project's own domain, every alert channel except SMS.\n- Eligibility: a public repository under an OSI-approved or FSF-free license with a commit in the last 90 days.\n- Apply by email to support@12hpy.com.\n\n## Pricing\n\nThe Pro plan at no cost for 12 months, renewed each year while the project is active.\n\n## Links\n\n- Website: <https://www.12hpy.com/open-source>\n"
+updated_at: "2026-12-09 23:38"
